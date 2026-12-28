@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Nepal Hill Drive</string>
+    <string name="cd_main_menu_bg">Panoramic view of the Himalayas in Nepal</string>
+    <string name="cd_location_preview">Scenic photograph of %1$s</string>
+    <string name="cd_vehicle_preview">Preview of %1$s</string>
+    <string name="cd_steer_left">Steer left and trim balance</string>
+    <string name="cd_steer_right">Steer right and trim balance</string>
+    <string name="cd_steering_wheel">Interactive steering wheel</string>
+    <string name="cd_brake">Brake pedal</string>
+    <string name="cd_accelerate">Accelerator pedal</string>
+    <string name="cd_reverse">Reverse gear toggle</string>
+    <string name="cd_handbrake">Handbrake</string>
+    <string name="cd_horn">Horn</string>
+    <string name="cd_door">Open or close passenger door</string>
+    <string name="cd_headlights">Toggle headlights</string>
+    <string name="cd_indicators">Toggle hazard indicators</string>
+    <string name="cd_camera">Switch camera zoom</string>
+    <string name="cd_music">Toggle music</string>
+    <string name="cd_pause">Pause game</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Nepal Hill Drive",
+  "description": "Photorealistic 2D side-view Himalayan hill driving simulator across Nepal with passenger transport, parking challenges, 9 vehicles, garage upgrades, dynamic weather, and synthesized audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
